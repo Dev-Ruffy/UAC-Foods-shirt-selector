@@ -1,0 +1,115 @@
+.container
+{
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.heading,
+.login-header
+{
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.uac-logo
+{
+  width: 6rem;
+}
+
+.heading__title
+{
+  font-size: var(--text-lg);
+}
+
+.heading__subtitle,
+.login-subtitle,
+.error-msg,
+.error-msg2
+{
+  font-size: var(--text-xs);
+}
+
+.login-container
+{
+  border-radius: 5px;
+  gap: 1.5rem;
+  padding: 1.5rem 1rem;
+}
+
+.form-label
+{
+  gap: 0.125rem;
+}
+
+input[type="text"]:focus-within
+{
+  border: 1px solid var(--clr-red900);
+}
+
+.login-btn
+{
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.25rem;
+}
+
+.login-btn:active
+{
+  background-color: var(--clr-red900);
+}
+
+/* min-width: 640px, 768px, 1024px, 1280px, 1536px */
+
+/* @media (width >=40rem)
+{} */
+
+/* @media (width >=48rem)
+{} */
+
+@media (width >=64rem)
+{
+  .uac-logo
+  {
+    width: 8rem;
+  }
+
+  .heading__title
+  {
+    font-size: var(--text-xl);
+  }
+
+  .heading__subtitle,
+  .login-subtitle
+  {
+    font-size: var(--text-sm);
+  }
+
+  .login-title
+  {
+    font-size: var(--text-lg);
+  }
+}
+
+@media (width >=80rem)
+{
+  .uac-logo
+  {
+    width: 9rem;
+  }
+
+  .heading__title
+  {
+    font-size: var(--text-2xl);
+  }
+
+  input,
+  .form-label,
+  .login-title
+  {
+    font-size: var(--text-lg);
+  }
+}
+
+/* @media (width >=96rem)
+{} */

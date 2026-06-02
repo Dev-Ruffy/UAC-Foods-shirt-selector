@@ -1,0 +1,89 @@
+.container
+{
+  gap: 1.5rem;
+}
+
+.flex
+{
+  display: flex;
+  align-items: center;
+}
+
+.flex-col
+{
+  display: flex;
+  flex-direction: column;
+}
+
+.btn
+{
+  background-color: var(--clr-red700);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+  color: var(--clr-white);
+}
+
+.no-display
+{
+  display: none;
+}
+
+/* FONT COLORS */
+.font-red700
+{
+  color: var(--clr-red700);
+}
+
+.font-red900
+{
+  color: var(--clr-red900);
+}
+
+.font-green700
+{
+  color: var(--clr-green700);
+}
+
+.font-white
+{
+  color: var(--clr-white);
+}
+
+.font-gray500
+{
+  color: var(--clr-gray500);
+}
+
+/* BACKGROUND COLORS */
+.bg-white
+{
+  background-color: var(--clr-white);
+}
+
+.bg-green700
+{
+  background-color: var(--clr-green700);
+}
+
+.bg-green900
+{
+  background-color: var(--clr-green900);
+}
+
+.bg-red700
+{
+  background-color: var(--clr-red700);
+}
+
+.bg-red900
+{
+  background-color: var(--clr-red900);
+}
+
+/* FONT WIEGHT */
+.font-bold
+{
+  font-weight: bold;
+}

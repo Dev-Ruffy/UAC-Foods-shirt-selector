@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- STYLES -->
+		<link rel="stylesheet" href="styles/main.css" />
+		<link rel="stylesheet" href="styles/utils.css" />
+		<link rel="stylesheet" href="styles/style.css" />
+		<!-- FONT -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- ICON -->
+		<link rel="icon" href="assets/icons/title-logo.png" />
+		<title>UAC Foods | Shirt Selector</title>
+	</head>
+	<body class="flex-col">
+		<header class="bg-green900 flex">
+			<div class="flex">
+				<img src="assets/icons/title-logo.png" alt="" class="header__logo" />
+				<p class="header__title">Random Shirt Selector</p>
+			</div>
+			<div class="nav">
+				<p class="staff-id"></p>
+				<button class="logout-btn btn">Logout</button>
+			</div>
+		</header>
+		<main>
+			<div class="main__heading flex-col">
+				<p class="heading__title font-green700 font-bold">Spin the wheel!</p>
+				<p class="heading__text font-gray500">
+					Click the button to get a random shirt
+				</p>
+			</div>
+			<main class="selector-container">
+				<!-- WHEEL SECTION -->
+				<section class="wheel-section flex-col">
+					<div class="wheel-wrapper">
+						<div class="pointer"></div>
+
+						<div class="wheel" id="wheel">
+							<div class="label label1">Shirt 1</div>
+							<div class="label label2">Shirt 2</div>
+							<div class="label label3">Shirt 3</div>
+							<div class="label label4">Shirt 4</div>
+							<div class="label label5">Shirt 5</div>
+							<div class="label label6">Shirt 6</div>
+							<div class="label label7">Shirt 7</div>
+
+							<div class="center-circle"></div>
+						</div>
+					</div>
+
+					<button class="spin-btn" id="spinBtn">Spin!</button>
+				</section>
+
+				<!-- DESKTOP RESULT -->
+				<section class="desktop-result" id="desktopResult">
+					<h3 id="shirtName">Your Shirt</h3>
+					<img id="shirtImage" src="" alt="" />
+				</section>
+			</main>
+
+			<!-- MOBILE MODAL -->
+			<div class="mobile-modal" id="mobileModal">
+				<div class="mobile-card">
+					<h2 id="mobileShirtName"></h2>
+					<img id="mobileShirtImage" src="" alt="" />
+					<button id="closeModal">Close</button>
+				</div>
+			</div>
+		</main>
+		<script src="src/main.js"></script>
+	</body>
+</html>

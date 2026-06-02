@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- STYLES -->
+		<link rel="stylesheet" href="styles/login.css" />
+		<link rel="stylesheet" href="styles/utils.css" />
+		<link rel="stylesheet" href="styles/style.css" />
+		<!-- FONT -->
+		<link
+			href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- ICON -->
+		<link rel="icon" href="assets/icons/title-logo.png" />
+		<title>UAC Foods | Shirt Selector</title>
+	</head>
+	<body>
+		<div class="container flex-col">
+			<div class="heading flex-col">
+				<img
+					src="assets/icons/webpage-logo.png"
+					alt="uac logo"
+					class="uac-logo"
+				/>
+				<p class="heading__title font-bold font-green700">
+					<span class="font-red700">Random</span> Shirt Selector
+				</p>
+				<p class="heading__subtitle font-gray500">
+					Spin the wheel. Get a random shirt
+				</p>
+			</div>
+			<div class="login-container flex-col bg-white">
+				<div class="login-header flex-col">
+					<p class="login-title font-bold font-red700">Login</p>
+					<p class="login-subtitle font-gray500">Enter your ID to continue</p>
+				</div>
+				<div class="login-form">
+					<form>
+						<label class="form-label flex-col">
+							ID
+							<input type="text" placeholder="Enter your ID" class="id-input" />
+						</label>
+						<p class="error-msg no-display font-red900">
+							Invalid ID. Please enter a correct ID
+						</p>
+						<p class="error-msg2 no-display font-red900">Please input an ID</p>
+						<input type="submit" value="Login" class="login-btn btn" />
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<script src="src/login.js"></script>
+	</body>
+</html>
